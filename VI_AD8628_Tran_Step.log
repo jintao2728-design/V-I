@@ -1,0 +1,17 @@
+LTspice 26.2.1 for Windows
+Circuit: C:\work\LTspice\V-I_AD8628\VI_AD8628_Tran_Step.net
+Start Time: Sun Dec 20 22:25:59 2026
+Options:solver=alt
+solver = Alternate
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = modified trap
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+C:\work\LTspice\V-I_AD8628\VI_AD8628_Tran_Step.net
+C:\Users\lijintao\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\lijintao\AppData\Local\LTspice\lib\sub\AD8628.sub
+
+Total elapsed time: 0.566 seconds.
